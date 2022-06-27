@@ -1,0 +1,1 @@
+Damit alle Steuerelemente und Funktionen für die Anwendung verfügbar sind, müssen die Quellen in der APP.XAML eingerichtet werden.
