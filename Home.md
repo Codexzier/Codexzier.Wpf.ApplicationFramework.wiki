@@ -1,3 +1,5 @@
+Projekt veraltet. Ich setze das Projekt mit .NET MAUI fort. Siehe https://github.com/Codexzier/Codexzier.Maui.ApplicationFramework/wiki
+
 * [[Lizenz|LizenzPage]]
 * [[Grundlagen|GrundlagenPage]]
 >  - [[Vorlage|Grundlagen_VorlagePage]]
